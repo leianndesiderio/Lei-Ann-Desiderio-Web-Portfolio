@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lei Ann Desiderio | Web Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="#home">Lei Ann Desiderio | Web Portfolio</a>
+    <button id="menuBtn" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div>
+        <h1>Lei Ann Desiderio | Web Portfolio</h1>
+        <p>Computer Technology student, BIT CT 3A</p>
+        <a class="button" href="#projects">See my projects</a>
+      </div>
+      <img src="Lei image.jpg" alt="Portrait of Lei Ann Desiderio">
+    </section>
+
+    <section id="about">
+      <h2>About me</h2>
+      <p>I’m Lei Ann, and I’m a Computer Technology student. I am interested in technology and improving my computer skills. I look forward to gaining more knowledge and experience in the IT field.</p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li><span>Arduino</span><span>6/10</span><div class="bar"><i data-level="6"></i></div></li>
+        <li><span>HTML</span><span>5/10</span><div class="bar"><i data-level="5"></i></div></li>
+        <li><span>CSS</span><span>4/10</span><div class="bar"><i data-level="4"></i></div></li>
+        <li><span>JavaScript</span><span>3/10</span><div class="bar"><i data-level="3"></i></div></li>
+        <li><span>SQL</span><span>3/10</span><div class="bar"><i data-level="3"></i></div></li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Class projects</h2>
+      <article>
+        <h3>Survey on the Condition and Utilization of PE Facilities</h3>
+      </article>
+      <article>
+        <h3>Faculty Schedule Board Web Design</h3>
+      </article>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p><a href="mailto:leianndesiderio@gmail.com">leianndesiderio@gmail.com</a></p>
+      <button class="button" id="copyBtn">Copy email</button>
+      <p id="status" role="status"></p>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> Lei Ann Desiderio</footer>
+  <script src="script.js"></script>
+</body>
+</html>

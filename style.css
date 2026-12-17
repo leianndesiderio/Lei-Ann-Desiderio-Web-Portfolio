@@ -1,0 +1,45 @@
+:root {
+  --bg: #f3e6d5;
+  --panel: #e6cfb1;
+  --accent: #a9774f;
+  --dark: #4a3020;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: "Trebuchet MS", Verdana, sans-serif; background: var(--bg); color: var(--dark); line-height: 1.6; }
+h1, h2, h3 { font-family: Georgia, serif; line-height: 1.2; }
+a { color: inherit; }
+
+header { position: fixed; top: 0; left: 0; right: 0; z-index: 10; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; padding: 1rem 6%; background: var(--panel); }
+.brand { font-weight: bold; text-decoration: none; }
+nav { display: flex; gap: 1.5rem; }
+nav a { text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+#menuBtn { display: none; font: inherit; background: none; border: 2px solid var(--dark); border-radius: 6px; padding: .2rem .8rem; color: var(--dark); }
+
+section { max-width: 900px; margin: auto; padding: 3.5rem 6%; scroll-margin-top: 4rem; }
+main { padding-top: 4rem; }
+h2 { font-size: 2rem; margin-bottom: 1rem; }
+
+.hero { display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
+.hero h1 { font-size: clamp(2.2rem, 6vw, 3.6rem); }
+.hero p { margin: .8rem 0 1.5rem; }
+.hero img { width: min(320px, 100%); aspect-ratio: 1 / 1; object-fit: cover; border-radius: 50%; border: 8px solid var(--accent); }
+
+.button { display: inline-block; font: inherit; background: var(--dark); color: var(--bg); border: 0; border-radius: 8px; padding: .7rem 1.4rem; text-decoration: none; cursor: pointer; }
+
+.skills { list-style: none; }
+.skills li { display: flex; flex-wrap: wrap; justify-content: space-between; margin-bottom: 1rem; }
+.bar { width: 100%; height: 12px; background: var(--panel); border-radius: 6px; overflow: hidden; }
+.bar i { display: block; height: 100%; width: 0; background: var(--accent); transition: width 1s; }
+
+article { background: var(--panel); border-left: 6px solid var(--accent); border-radius: 8px; padding: 1.2rem; margin-bottom: 1rem; }
+
+footer { text-align: center; padding: 1.5rem; background: var(--dark); color: var(--bg); }
+
+@media (max-width: 650px) {
+  #menuBtn { display: block; }
+  nav { display: none; width: 100%; flex-direction: column; gap: .5rem; padding-top: 1rem; }
+  nav.open { display: flex; }
+  .hero { flex-direction: column-reverse; text-align: center; }
+}
